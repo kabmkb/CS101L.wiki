@@ -6,5 +6,5 @@ You can work on this bottom up or top down.  Bottom up means working on individu
 Top down means you work on the overall flow first without any details filled in.  Possibly create the outer loop to continue playing, then with successive iterations keep applying more detail.
 
 Ans: ![Image 1](https://github.com/kabmkb/CS101L/blob/main/Assignment_2/Screenshots/1.png)
-https://github.com/kabmkb/CS101L/blob/main/Assignment_2/Screenshots/2.png
+![Image 2](https://github.com/kabmkb/CS101L/blob/main/Assignment_2/Screenshots/2.png)
 
