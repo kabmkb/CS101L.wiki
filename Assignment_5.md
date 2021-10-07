@@ -1,0 +1,1 @@
+![Image 1](https://github.com/Ivash10/CS101L/blob/main/CS101L_Ivash/Assignment%203/Screenshot/Capture.PNG)
